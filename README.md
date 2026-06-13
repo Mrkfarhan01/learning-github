@@ -1,2 +1,3 @@
-# learning-github
-A repository for practicing GitHub basics.
+# Welcome 
+This is my first Github repository.
+Created by Farhan
